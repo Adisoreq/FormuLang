@@ -16,7 +16,8 @@ tests/
 │   ├── validation/          validation errors and messages
 │   ├── functions/           Core functions (FORMAT, time functions, basics)
 │   └── context/             Iteration Context and Time Context
-└── stock/                   Stock standard
+├── stock/                   Stock standard
+└── algebra/                 Algebra standard
 ```
 
 

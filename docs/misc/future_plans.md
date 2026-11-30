@@ -18,112 +18,15 @@ Possible future additions: time zone names with daylight saving time (e.g. `"Eur
 
 ### 3. Geometry Extension
 
-#### Description
+Not a separate standard. Points, vectors and transformations are covered by the [**Algebra**](../standards/algebra/README.md) standard: a 2-D or 3-D point is a vector (`[10, 4]`), the distance is `NORM($b - $a)`, and a rotation, a scale or their combination is a matrix applied with `MATMUL` (see the [Algebra examples](../standards/algebra/examples/algebra_examples.md)).
 
-Allows geometrical operations
-
-#### Example 1
-
-2D points
-
-Formula:
-```php
-$a = POINT_2D(10, 4)
-$b = POINT_2D(2.5, -2)
-DISTANCE($a, $b)
-```
-
-Result:
-```
-9.6046863561493
-```
-
-#### Example 2
-
-2D figures
-
-Formula:
-```php
-$a = POINT_2D(0, 0); $b = POINT_2D(0, 4); $c = POINT_2D(4, 4); $d = POINT_2D(4, 0)
-$ab = EDGE_2D($a, $b); $bc = EDGE_2D($b, $c); $cd = EDGE_2D($c, $d); $da = EDGE_2D($d, $a)
-
-FIGURE_2D($ab, $bc, $cd, $da)
-```
-
-Result:
-```js
-[Geometry.Figure2D] {
-    vertices: [
-        [Geometry.Point2D] { x: 0; y: 0 },
-        [Geometry.Point2D] { x: 0; y: 4 },
-        [Geometry.Point2D] { x: 4; y: 4 },
-        [Geometry.Point2D] { x: 4; y: 0 },
-    ],
-    edges: [
-        [Geometry.Edge2D] {
-            start: [Geometry.Point2D] { x: 0; y: 0 },
-            end: [Geometry.Point2D] { x: 0; y: 4 },
-            length: 4
-        },
-        [Geometry.Edge2D] {
-            start: [Geometry.Point2D] { x: 0; y: 4 },
-            end: [Geometry.Point2D] { x: 4; y: 4 },
-            length: 4
-        },
-        [Geometry.Edge2D] {
-            start: [Geometry.Point2D] { x: 4; y: 4 },
-            end: [Geometry.Point2D] { x: 4; y: 0 },
-            length: 4
-        },
-        [Geometry.Edge2D] {
-            start: [Geometry.Point2D] { x: 4; y: 0 },
-            end: [Geometry.Point2D] { x: 0; y: 0 },
-            length: 4
-        }
-    ],
-    perimeter: [Geometry.Perimeter2D] {
-        functions: null,
-        length: 16
-    },
-    area: 16
-}
-```
-
-#### Example 3
-
-2D circle
-
-Formula:
-```php
-$center = POINT_2D(2, 2)
-$radius = 4
-
-CIRCLE_2D($center, $radius)
-```
-
-Result:
-```js
-[Geometry.Circle2D] {
-    vertices: null,
-    edges: null,
-    center: [Geometry.Point2D] { x: 2, y: 2 };
-    radius: 4,
-    area: 50.2654824574,
-    perimeter: [Geometry.Perimeter2D] {
-        functions: [
-            (x) => 2 + SQRT(r^2 - (x - 2)^2),
-            (x) => 2 - SQRT(r^2 - (x - 2)^2)
-        ],
-        length: 25.1327412287
-    }
-}
-```
+The figures of the earlier draft (`Geometry.Figure2D`, `Geometry.Circle2D` with `area` and `perimeter`) are dropped: they are rarely computed by the users of a host application, and the extended types `Geometry.*` stay only as illustrations of [extended types](../core/types.md#extended-types) and [inheritance](../semantics/inheritance.md).
 
 ### 4. Algebra Extension
 
-#### Descriptions
+Specified as the [**Algebra**](../standards/algebra/README.md) standard (`algebra-1.0`): vectors and matrices as plain arrays, element-wise arithmetic, `DOT`, `CROSS`, `NORM`, `MATMUL`, `TRANSPOSE`, `DET`, `INVERSE`, `SOLVE` and more.
 
-Provides calculations with new types: Vector, Matrix.
+Possible future additions: decompositions (LU, QR), eigenvalues and the rank, once their results can be specified as precisely as the [elimination](../standards/algebra/README.md#elimination).
 
 ## Implementations
 

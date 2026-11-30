@@ -30,7 +30,7 @@ FormuLang is a language standard for parsers and interpreters that calculate the
 - **Two variable scopes** - `$` marks context variables of the formula, `@` marks environment variables of the host application.
 - **Errors as values** - an error is a value that a formula can check, e.g. with `ISERR`. An error that is not handled stops the execution and becomes the result.
 - **Context types** - the host application runs a formula once, once per element of a collection (**Iteration Context**), or once per frame as time passes (**Time Context**).
-- **Standards** - the **Core** standard is the basis; extensions such as **Stock** (candles, indicators, patterns, strategies) add their own types, functions and contexts.
+- **Standards** - the **Core** standard is the basis; extensions such as **Stock** (candles, indicators, patterns, strategies) and **Algebra** (vectors, matrices, linear systems) add their own types, functions, contexts and overloads.
 
 ### Execution pipeline
 
@@ -62,7 +62,7 @@ FormuLang is ready to use: two libraries implement the standard and pass all of 
   </tr>
 </table>
 
-Both libraries support the **Core** and **Stock** standards. To write an implementation for another language, follow the [documentation](docs/README.md) and run the [conformance tests](tests/README.md): an implementation **conforms** to a standard if it passes every test case that requires only the standards it supports.
+Both libraries support the **Core** and **Stock** standards; the **Algebra** standard is specified, and its implementations follow. To write an implementation for another language, follow the [documentation](docs/README.md) and run the [conformance tests](tests/README.md): an implementation **conforms** to a standard if it passes every test case that requires only the standards it supports.
 
 
 ## Syntax
@@ -143,15 +143,16 @@ $result
 
 ## Project Status
 
-Current version: **1.3** - Core standard `core-1.3`, Stock standard `stock-1.3`. The design is in the [proposals for 1.3](./docs/misc/proposals_1.3.md) and [for 1.2](./docs/misc/proposals.md).
+Current version: **1.3** - Core standard `core-1.3`, Stock standard `stock-1.3`, Algebra standard `algebra-1.0`. The design is in the [proposals for 1.3](./docs/misc/proposals_1.3.md) and [for 1.2](./docs/misc/proposals.md).
 
 The specification is stable: changes within the `1.x` versions are backward compatible.
 
 - [x] **Core syntax specification**
 - [x] **Core semantic specification**
-- [x] **Extension standards specification** (Stock)
+- [x] **Extension standards specification** (Stock, Algebra)
 - [x] **Conformance tests**
-- [x] **Implementations** ([FormuLang.NET](https://github.com/Adisoreq/formulang-dotnet), [FormuLang-TS](https://github.com/Adisoreq/formulang-ts))
+- [x] **Implementations** ([FormuLang.NET](https://github.com/Adisoreq/formulang-dotnet), [FormuLang-TS](https://github.com/Adisoreq/formulang-ts)) of Core and Stock
+- [ ] **Algebra implementations**
 
 
 ## Trivia

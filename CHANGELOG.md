@@ -9,6 +9,19 @@ Main language changes: syntax, semantics, functionality and implementation struc
 </div>
 
 
+## 2026-11-30
+
+A new extension standard: Algebra `1.0` ([Algebra changelog](./docs/standards/algebra/CHANGELOG.md)). Requires `core-1.3+`.
+
+### Added
+- The [**Algebra**](./docs/standards/algebra/README.md) standard: vectors and matrices as plain arrays, [element-wise arithmetic](./docs/standards/algebra/README.md#element-wise-arithmetic) with `+`, `-`, `*`, `/` and unary `-`, one specified [elimination](./docs/standards/algebra/README.md#elimination) algorithm, and the functions `ZEROS`, `IDENTITY`, `SHAPE`, `ISVEC`, `ISMAT`, `COLUMN`, `DOT`, `CROSS`, `NORM`, `NORMALIZE`, `MATMUL`, `TRANSPOSE`, `TRACE`, `DET`, `INVERSE` and `SOLVE`, with [examples](./docs/standards/algebra/examples/algebra_examples.md).
+- [Overloads added by extension standards](./docs/standards/README.md#overloads-added-by-extension-standards): an extension standard may add overloads to the functions of the standards it requires; they are checked after the original overloads and only match arguments that matched no overload before.
+- Conformance tests: [tests/algebra/algebra.json](./tests/algebra/algebra.json).
+
+### Changed
+- The [standards](./docs/standards/README.md) list, the [documentation index](./docs/README.md), `README.md` and the Core pages of `ADD`, `SUB`, `MUL`, `DIV` and `NEG` refer to `algebra-1.0`.
+- [Future plans](./docs/misc/future_plans.md): the Geometry draft is covered by Algebra (points are vectors, transformations are matrices); its figure types are dropped.
+
 ## 2026-11-28
 
 New versions of the standards: Core `1.3` ([Core changelog](./docs/standards/core/CHANGELOG.md)) and Stock `1.3` ([Stock changelog](./docs/standards/stock/CHANGELOG.md)), both backward compatible. The design and the proposals that were not taken are in [Proposals for the 1.3 standards](./docs/misc/proposals_1.3.md).

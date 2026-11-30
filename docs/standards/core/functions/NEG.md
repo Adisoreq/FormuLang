@@ -48,6 +48,12 @@ Examples:
 | :-: | :-------: |
 | null | null |
 
+---
+
+### Algebra overloads
+
+With the [**Algebra**](../../algebra/README.md) standard, `NEG` also accepts an array (`-[1, -2]` is `[-1, 2]`), computed element by element. See [Element-wise arithmetic](../../algebra/README.md#element-wise-arithmetic). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`ARGUMENT_ERROR`](../errors/ARGUMENT_ERROR.md) - the arguments match no overload. If one of the arguments is an **Error**, that **Error** is returned instead (see [Evaluation](../../../semantics/evaluation.md#3-function-call)).

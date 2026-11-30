@@ -52,6 +52,12 @@ Examples:
 | 1 | null | null |
 | null | null | null |
 
+---
+
+### Algebra overloads
+
+With the [**Algebra**](../../algebra/README.md) standard, `SUB` also accepts two arrays of the same shape, or an array and a **Number** (or `null`), computed element by element. See [Element-wise arithmetic](../../algebra/README.md#element-wise-arithmetic). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - the result is not a finite number (for example, it is too large).
