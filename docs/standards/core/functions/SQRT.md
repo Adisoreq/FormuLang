@@ -27,6 +27,12 @@ Examples:
 | 2 | 1.4142135623730951 |
 | 0 | 0 |
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `SQRT` also accepts a quantity whose unit has even exponents (`SQRT(16m^2)` is `4m`). See [Powers and roots](../../units/README.md#powers-and-roots). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - `num` is negative.

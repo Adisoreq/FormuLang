@@ -38,7 +38,7 @@
          2. Else, append symbol and set **dot present** to **true**.
       3. Else, if **current character** is a **letter** and appending it keeps the token a prefix of a valid **Number** literal in the active standard (for example `e` or `E` in a decimal token, `x` or `X` after a leading `0`, a hexadecimal digit in a hexadecimal token), append it.
       4. Else, if **current character** is a **plus (`+`)** or **minus (`-`)** symbol, **previous character** is `e` or `E`, the **current token** is not hexadecimal, and **next character** is a digit, append symbol (sign of the exponent).
-      5. Else, if **current character** is a **letter**, close the current token, open an **Identifier** token, and append the character.
+      5. Else, if **current character** is a **letter**, close the current token, open an **Identifier** token, and append the character. With the [**Units**](../standards/units/README.md) standard, a decimal token keeps the letter instead, as the start of a [unit suffix](../standards/units/README.md#unit-literals) (`250cm`).
       6. Else, if **current character** is a **white space**, close the current token.
       7. Else, if **current character** is a **quotation mark (`"`)**, stop the process and return **syntax error**.
       8. Else, if **current character** is an [**operator character**](../syntax/symbols.md#symbols-classification), close the current token and initialize **Operator** token with **current character**. This includes `+` and `-` outside of an exponent, which are always operators.
@@ -242,6 +242,14 @@ Start --> 1 --> 1.1
       <td>Append symbol</td>
    </tr>
 </table>
+
+### Syntax added by extension standards
+
+An extension standard may change the **Number** mode for formulas that are a syntax error without it (see [Syntax added by extension standards](../standards/README.md#syntax-added-by-extension-standards)):
+
+| Standard | Change |
+| :------- | :----- |
+| [**Units**](../standards/units/README.md) | A letter after a decimal number opens a [unit suffix](../standards/units/README.md#unit-literals) of the **Number** token instead of an **Identifier** token: `250cm`, `100km/h`, `2m^2`. White space still separates the tokens: `5 m` is a number and an identifier. |
 
 
 ## Tokenization state

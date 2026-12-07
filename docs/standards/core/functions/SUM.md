@@ -31,6 +31,12 @@ Examples:
 | [ 1, null ] | null |
 | [ ] | 0 |
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `SUM` also accepts an array of quantities with the same dimension; the result is in the unit of the first element (`SUM([1km, 500m])` is `1.5km`). See [Aggregates](../../units/README.md#aggregates). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - the result is not a finite number (for example, it is too large).

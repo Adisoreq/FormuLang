@@ -58,6 +58,12 @@ Examples:
 
 With the [**Algebra**](../../algebra/README.md) standard, `MUL` also accepts two arrays of the same shape (the element-wise product, not the matrix product), or an array and a **Number** (or `null`), computed element by element. See [Element-wise arithmetic](../../algebra/README.md#element-wise-arithmetic). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `MUL` also accepts a quantity and a **Number**, or two quantities, whose units are multiplied (`2m * 3m` is `6m^2`). See [Multiplication and division](../../units/README.md#multiplication-and-division). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - the result is not a finite number (for example, it is too large).

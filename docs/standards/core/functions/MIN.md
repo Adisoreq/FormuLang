@@ -116,6 +116,12 @@ Examples:
 See [argument collection template](../../../implementation/argument_collection_template.md#matching-overloads) for the full overload resolution walkthrough of `MAX`.
 
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `MIN` also accepts two or more quantities, or an array of quantities, with the same dimension, and returns the smallest one in its own unit (`MIN(1m, 50cm)` is `50cm`). See [Aggregates](../../units/README.md#aggregates). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - `handler` returns a value that is neither a **Number** nor `null` (before `core-1.3`, also an empty array).

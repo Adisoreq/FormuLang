@@ -33,6 +33,12 @@ Examples:
 | 5 | 6 | false |
 | "a" | "a" | true |
 
+---
+
+### Units
+
+The [**Units**](../../units/README.md) standard adds no overloads to `EQU`. A quantity is an **Object**, so `EQU` compares its value and its unit like the keys of any object: `100cm == 1m` is `false`. Use [`EQUIV`](../../units/functions/EQUIV.md) to compare quantities after the conversion. See [Equality](../../units/README.md#equality).
+
 ## Errors
 
 None. The argument accepts **Any type**, so an **Error** argument is received as a value and is not propagated.

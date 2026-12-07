@@ -29,6 +29,12 @@ Examples:
 | 5 | 0 | 1 |
 | 4 | 0.5 | 2 |
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `POW` also accepts a quantity as `base`; the exponents of its unit are multiplied by `exp` (`(3m)^2` is `9m^2`). See [Powers and roots](../../units/README.md#powers-and-roots). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - `base` is `0` and `exp` is negative, `base` is negative and `exp` is not a whole number, or the result is not a finite number.

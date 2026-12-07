@@ -36,7 +36,7 @@ Native functions and procedures are **named** functions; lambda functions are **
 
 Both kinds are invoked through a [function call](../implementation/function_call.md) structure.
 
-An extension standard may add overloads to a named function of a standard it requires (e.g. **Algebra** adds array overloads to `ADD`). The added overloads are checked after the original ones and only match arguments that matched no overload before; see [Overloads added by extension standards](../standards/README.md#overloads-added-by-extension-standards).
+An extension standard may add overloads to a named function of a standard it requires (e.g. **Algebra** adds array overloads to `ADD`, **Units** adds overloads for quantities). The added overloads are checked after the original ones and only match arguments that matched no overload before; see [Overloads added by extension standards](../standards/README.md#overloads-added-by-extension-standards).
 
 ## Principles
 

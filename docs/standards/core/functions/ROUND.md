@@ -32,6 +32,12 @@ Examples:
 | 4.5 | 0 | 5 |
 | 4.5 | (omitted) | 5 |
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `ROUND` also accepts a quantity, rounded in its own unit (`ROUND(1.2345km, 2)` is `1.23km`). See [Sign and rounding](../../units/README.md#sign-and-rounding). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - `precision` is not a whole number.

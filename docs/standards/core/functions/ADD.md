@@ -83,6 +83,12 @@ Examples:
 
 With the [**Algebra**](../../algebra/README.md) standard, `ADD` also accepts two arrays of the same shape, or an array and a **Number** (or `null`), computed element by element. See [Element-wise arithmetic](../../algebra/README.md#element-wise-arithmetic). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `ADD` also accepts two quantities with the same dimension, with the result in the unit of the left operand (`250cm + 5m` is `750cm`), and a quantity with `null`. See [Addition and subtraction](../../units/README.md#addition-and-subtraction). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - the result is not a finite number (for example, it is too large).

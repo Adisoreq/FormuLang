@@ -9,6 +9,21 @@ Main language changes: syntax, semantics, functionality and implementation struc
 </div>
 
 
+## 2026-12-07
+
+A new extension standard: Units `1.0` ([Units changelog](./docs/standards/units/CHANGELOG.md)). Requires `core-1.3+`.
+
+### Added
+- The [**Units**](./docs/standards/units/README.md) standard: the extended type `Units.Quantity` (a number with a unit), [dimensions](./docs/standards/units/README.md#dimensions) carried through `*`, `/` and `^`, a specified [conversion](./docs/standards/units/README.md#conversion) algorithm, the [unit catalog](./docs/standards/units/catalog.md) with SI and binary prefixes, [temperatures](./docs/standards/units/README.md#temperatures), [custom units](./docs/standards/units/README.md#custom-units) of the host application (`CUSTOM_UNITS`), overloads of `ADD`, `SUB`, `MUL`, `DIV`, `NEG`, `ABS`, `ROUND`, `POW`, `SQRT`, `LES`, `LEQ`, `GRE`, `GEQ`, `MIN`, `MAX`, `SUM` and `AVG`, the functions `QTY`, `CONVERT`, `ISQTY`, `COMPATIBLE` and `EQUIV`, the warning `QUANTITY_EQUALITY`, and [examples](./docs/standards/units/examples/units_examples.md).
+- [Unit literals](./docs/standards/units/README.md#unit-literals): `250cm`, `100km/h`, `9.81m/s^2`, read by the tokenization when `units-1.0` is supported.
+- [Syntax added by extension standards](./docs/standards/README.md#syntax-added-by-extension-standards): an extension standard may give a meaning to formulas that give no value without it; the added syntax is reserved for it.
+- Conformance tests: [tests/units/units.json](./tests/units/units.json).
+
+### Changed
+- The [standards](./docs/standards/README.md) list, the [documentation index](./docs/README.md), `README.md`, the [tokenization](./docs/semantics/tokenization.md), the Core [parsing](./docs/standards/core/semantics/parsing.md) and the Core pages of the functions with Units overloads (and of `EQU` and `NEQ`, which have none) refer to `units-1.0`.
+- [Messages of the parsing errors](./docs/standards/core/semantics/warnings.md#messages-of-the-parsing-errors): the message for a number directly followed by a letter names the `units-1.0` standard. Only the message changes; the code stays `SYNTAX_ERROR`.
+- [Future plans](./docs/misc/future_plans.md): the Units extension is specified.
+
 ## 2026-11-30
 
 A new extension standard: Algebra `1.0` ([Algebra changelog](./docs/standards/algebra/CHANGELOG.md)). Requires `core-1.3+`.

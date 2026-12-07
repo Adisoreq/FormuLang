@@ -62,6 +62,12 @@ Examples:
 
 With the [**Algebra**](../../algebra/README.md) standard, `DIV` also accepts two arrays of the same shape, or an array and a **Number** (or `null`), computed element by element. See [Element-wise arithmetic](../../algebra/README.md#element-wise-arithmetic). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `DIV` also accepts a quantity and a **Number**, or two quantities, whose units are divided (`100km / 2h` is `50km/h`). See [Multiplication and division](../../units/README.md#multiplication-and-division). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - `b` is `0`, or the result is not a finite number.

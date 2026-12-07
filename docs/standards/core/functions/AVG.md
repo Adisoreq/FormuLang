@@ -30,6 +30,12 @@ Examples:
 | [ 10, 20, 30 ] | 20 |
 | [ 1, null ] | null |
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `AVG` also accepts an array of quantities with the same dimension; the result is in the unit of the first element (`AVG([20C, 22C, 27C])` is `23C`). See [Aggregates](../../units/README.md#aggregates). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`OPERATION_ERROR`](../errors/OPERATION_ERROR.md) - the array is empty.

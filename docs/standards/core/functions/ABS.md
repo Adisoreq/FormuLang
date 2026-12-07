@@ -49,6 +49,12 @@ Examples:
 | :-: | :-------: |
 | null | null |
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `ABS` also accepts a quantity and keeps its unit (`ABS(-5m)` is `5m`). See [Sign and rounding](../../units/README.md#sign-and-rounding). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`ARGUMENT_ERROR`](../errors/ARGUMENT_ERROR.md) - the arguments match no overload. If one of the arguments is an **Error**, that **Error** is returned instead (see [Evaluation](../../../semantics/evaluation.md#3-function-call)).

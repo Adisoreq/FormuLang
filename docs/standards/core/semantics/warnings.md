@@ -48,6 +48,12 @@ $buy = (CLOSE[I] > $ema
         && $rsi < 30)
 ```
 
+A number directly followed by a letter (e.g. `250cm`) is a [unit literal](../../units/README.md#unit-literals) of the **Units** standard. In an environment without `units-1.0` in `STANDARDS`, it is a `SYNTAX_ERROR` (the number is followed by an identifier), and the message should name the standard:
+
+| Problem | Message pattern |
+| :------ | :-------------- |
+| A number directly followed by a letter, without `units-1.0` | `"<number><letters>" at line <L> is a number with a unit, which requires the "units-1.0" standard. Otherwise, put an operator between "<number>" and "<letters>".` |
+
 
 ## Examples
 

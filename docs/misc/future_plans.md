@@ -28,6 +28,12 @@ Specified as the [**Algebra**](../standards/algebra/README.md) standard (`algebr
 
 Possible future additions: decompositions (LU, QR), eigenvalues and the rank, once their results can be specified as precisely as the [elimination](../standards/algebra/README.md#elimination).
 
+### 5. Units Extension
+
+Specified as the [**Units**](../standards/units/README.md) standard (`units-1.0`): unit literals (`250cm`, `100km/h`), dimensions, conversions, temperatures and custom units of the host application.
+
+Possible future additions: quantities in the element-wise arithmetic of **Algebra** (vectors with units), angle units, and the formatting of quantities.
+
 ## Implementations
 
 Done: the standard is implemented by [FormuLang.NET](https://github.com/Adisoreq/formulang-dotnet) (NuGet, C# .NET 8.0+) and [FormuLang-TS](https://github.com/Adisoreq/formulang-ts) (npm `formulang-ts`, TypeScript and JavaScript). See [Implementations](../../README.md#implementations).

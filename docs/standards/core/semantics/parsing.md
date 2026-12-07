@@ -95,7 +95,7 @@ The prefix step consumes the next token as the start of an operand. If there is 
 
 | Token | Behaviour |
 | :---- | :-------- |
-| **Number** | Create a **Value** node. The token content must match a [number literal](../../../syntax/literals.md#3-number) pattern; otherwise return a **syntax error**. |
+| **Number** | Create a **Value** node. The token content must match a [number literal](../../../syntax/literals.md#3-number) pattern; otherwise return a **syntax error**. With the [**Units**](../../units/README.md) standard, a token with a [unit suffix](../../units/README.md#unit-literals) creates the **Function** node `QTY(number, "suffix")` instead (`250cm` is `QTY(250, "cm")`); its number part must match the pattern. |
 | `"` | Consume the following **Text** token and the closing `"` operator. Create a **Value** node of type `Text`. |
 | **Identifier** `null` `true` `false` | Create the **Value** node of the corresponding [literal](../../../syntax/literals.md). |
 | **Identifier** followed by `(`, not contained in any entry of **Lambda scopes** | Parse a [function call](#function-call). |

@@ -54,6 +54,12 @@ Examples:
 
 With `null`, the comparisons are not each other's negation: `null > 1` and `null <= 1` are both `false`, so `!(a > b)` is `true` while `a <= b` is `false`. Write the opposite condition directly (e.g. `CLOSE[I] < $ema[I]`), not as a negation.
 
+---
+
+### Units overloads
+
+With the [**Units**](../../units/README.md) standard, `LEQ` also accepts two quantities with the same dimension, compared after the conversion (`100cm <= 1m` is `true`). See [Comparisons](../../units/README.md#comparisons). The overloads above do not change ([Overloads added by extension standards](../../README.md#overloads-added-by-extension-standards)).
+
 ## Errors
 
 - [`ARGUMENT_ERROR`](../errors/ARGUMENT_ERROR.md) - the arguments match no overload. If one of the arguments is an **Error**, that **Error** is returned instead (see [Evaluation](../../../semantics/evaluation.md#3-function-call)).
