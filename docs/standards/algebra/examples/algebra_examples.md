@@ -129,14 +129,14 @@ Series of the **Stock** standard are **Arrays** of `N` numbers, so the element-w
 ```php
 REQUIRE(["stock-1.3+", "algebra-1.0+"])
 
-$short = LOAD_INDICATOR("EMA", { period: PARAMETERS.short_period }, SOURCE)
-$long = LOAD_INDICATOR("EMA", { period: PARAMETERS.long_period }, SOURCE)
+$short = LOAD_INDICATOR("EMA", { period: PARAMETERS.fast }, SOURCE)
+$long = LOAD_INDICATOR("EMA", { period: PARAMETERS.slow }, SOURCE)
 
 # MACD line for every candle: one subtraction of two series
 $line = $short - $long
 
 $macd = $line[I]
-$signal = LOAD_INDICATOR("EMA", { period: PARAMETERS.signal_period }, $line)[I]
+$signal = LOAD_INDICATOR("EMA", { period: PARAMETERS.signal }, $line)[I]
 
 IF(OR(ISNULL($macd), ISNULL($signal)),
    null,

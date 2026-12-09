@@ -96,4 +96,4 @@ A condition that only one side has (e.g. a bullish pattern) can be given a weigh
 - [`SCORE`](SCORE.md)
 - [Stock standard](../README.md#strategy-context)
 - [Stock functions](README.md)
-- [Pattern and strategy examples](../examples/strategy_examples.md#example-9-buy-and-sell-conditions-on-other-timeframes)
+- [Strategy examples](../examples/strategy_examples.md#example-7-buy-and-sell-conditions-on-other-timeframes)

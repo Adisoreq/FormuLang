@@ -36,7 +36,7 @@ Algorithm:
 
 To check the current candle, index the result with `I`: `LOAD_PATTERN("ENGULFING")[I]`.
 
-Examples (registry with `ENGULFING` from the [pattern examples](../examples/strategy_examples.md#example-1-bullish-engulfing-pattern), 4 candles, the third one is a bullish engulfing):
+Examples (registry with `ENGULFING` from the [pattern examples](../examples/pattern_examples.md#example-1-bullish-engulfing-pattern), 4 candles, the third one is a bullish engulfing):
 
 | Formula | Result |
 | :------ | :----- |
@@ -85,4 +85,4 @@ Like indicators, pattern formulas are deterministic: the same pattern, parameter
 - [Stock standard](../README.md)
 - [Stock functions](README.md)
 - [`LOAD_INDICATOR`](LOAD_INDICATOR.md)
-- [Pattern and strategy examples](../examples/strategy_examples.md)
+- [Pattern examples](../examples/pattern_examples.md)

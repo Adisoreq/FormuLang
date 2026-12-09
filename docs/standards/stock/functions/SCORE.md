@@ -137,4 +137,4 @@ $buy = { trend: CLOSE[I] > $ema[I], momentum: $rsi[I] > 50, cross: CROSSOVER($ma
 - [Stock standard](../README.md#strategy-context)
 - [Stock functions](README.md)
 - [`SIGNAL_SCORE`](SIGNAL_SCORE.md)
-- [Pattern and strategy examples](../examples/strategy_examples.md)
+- [Strategy examples](../examples/strategy_examples.md)

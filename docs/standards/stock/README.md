@@ -305,7 +305,8 @@ Common rules of the series functions (see [Stock functions](functions/README.md#
 ## Examples
 
 - [Indicator examples](examples/indicator_examples.md)
-- [Pattern and strategy examples](examples/strategy_examples.md)
+- [Pattern examples](examples/pattern_examples.md)
+- [Strategy examples](examples/strategy_examples.md)
 
 
 ## Reference
